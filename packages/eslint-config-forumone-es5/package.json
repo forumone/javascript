@@ -1,7 +1,7 @@
 {
   "name": "@forumone/eslint-config-es5",
   "description": "Forum One's ESLint configuration for JavaScript and TypeScript",
-  "version": "5.0.2",
+  "version": "5.0.3",
   "type": "module",
   "publishConfig": {
     "access": "public"
@@ -49,7 +49,7 @@
   },
   "peerDependencies": {
     "eslint": "^9.22.0 || ^10.0.0",
-    "eslint-plugin-storybook": "^10.6.5",
+    "eslint-plugin-storybook": "^10.6.5 || ^11.0.0",
     "prettier": "^3.8.0",
     "typescript": ">=5.9.0 <6.1.0"
   },
