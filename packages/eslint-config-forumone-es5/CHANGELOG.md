@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 5.0.3
 - `eslint-plugin-storybook` peer range is now `^10.6.5 || ^11.0.0`. The
   `/storybook` config works unchanged on both; v11's recommended preset
   additionally enables `storybook/static-csf-properties`. The committed rule
