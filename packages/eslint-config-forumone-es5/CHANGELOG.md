@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.0.3
+- `eslint-plugin-storybook` peer range is now `^10.6.5 || ^11.0.0`. The
+  `/storybook` config works unchanged on both; v11's recommended preset
+  additionally enables `storybook/static-csf-properties`. The committed rule
+  snapshot is generated against v10 (the devDependency).
+
 ## 5.0.1
 - Dependency bumps within existing majors: `typescript-eslint` ^8.72.1,
   `@eslint/js` ^9.39.5 (kept on 9.x because 10.x only supports ESLint 10),
